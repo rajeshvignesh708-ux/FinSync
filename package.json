@@ -1,0 +1,27 @@
+{
+  "name": "finsync",
+  "private": true,
+  "version": "1.0.0",
+  "description": "FinSync — Full-Stack Family Finance Sync Platform (React + Express + MongoDB)",
+  "workspaces": [
+    "frontend",
+    "backend",
+    "db"
+  ],
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c green,cyan \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "npm --workspace=frontend run dev",
+    "dev:backend": "npm --workspace=backend run dev",
+    "build": "npm --workspace=backend run build && npm --workspace=frontend run build",
+    "build:frontend": "npm --workspace=frontend run build",
+    "build:backend": "npm --workspace=backend run build",
+    "lint": "npm --workspace=frontend run lint",
+    "preview": "npm --workspace=frontend run preview",
+    "db:check": "npm --workspace=db run check",
+    "db:seed": "npm --workspace=db run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.3"
+  }
+}

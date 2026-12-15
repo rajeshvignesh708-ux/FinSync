@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+    "skipLibCheck": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "noEmit": true
+  },
+  "include": [
+    "src/**/*.ts",
+    "../db/index.ts",
+    "../db/connection/**/*.ts",
+    "../db/models/**/*.ts",
+    "../db/seeds/**/*.ts"
+  ],
+  "exclude": ["../db/legacy", "node_modules"]
+}

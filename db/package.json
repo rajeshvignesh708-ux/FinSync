@@ -1,0 +1,25 @@
+{
+  "name": "@finsync/db",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./connection": "./connection/mongodb.ts",
+    "./models": "./models/index.ts",
+    "./seeds": "./seeds/demoData.ts"
+  },
+  "scripts": {
+    "check": "tsx scripts/checkConnection.ts",
+    "seed": "tsx seeds/seedFinSync.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongoose": "^8.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "tsx": "^4.19.3",
+    "typescript": "~6.0.2"
+  }
+}
